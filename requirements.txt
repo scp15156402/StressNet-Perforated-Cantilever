@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+tqdm
+h5py
+torch
+torchvision
+ansys-mapdl-core

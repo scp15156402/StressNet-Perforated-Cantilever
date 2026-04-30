@@ -1,0 +1,94 @@
+# =========================
+# Data (large files)
+# =========================
+data/raw/
+data/processed/
+data/demo/
+data/kaggle_package/full/
+data/kaggle_package/demo/
+data/kaggle_package/model/
+data/kaggle_package/sample_visualizations/
+!data/kaggle_package/README.md
+
+# =========================
+# Outputs / generated results
+# =========================
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# =========================
+# Model weights
+# =========================
+models/
+*.pth
+*.pt
+*.ckpt
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+*.out
+*.err
+
+# =========================
+# Python cache and bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+ENV/
+.venv/
+.venv312/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Secrets and credentials
+# =========================
+kaggle.json
+*.pem
+*.key
+
+# =========================
+# Temporary and cache files
+# =========================
+.cache/
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.tar
+*.gz
